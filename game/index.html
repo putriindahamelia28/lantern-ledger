@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Ledger — a fog-of-war maze</title>
+<style>
+  html,body{margin:0;padding:0;background:#070a18;height:100%;overflow:hidden}
+  #wrap{position:fixed;inset:0;display:flex;align-items:center;justify-content:center;background:radial-gradient(1200px 700px at 50% 40%,#141b38 0%,#070a18 70%)}
+  canvas{display:block;box-shadow:0 18px 60px rgba(0,0,0,.65);border-radius:10px;cursor:pointer}
+</style>
+</head>
+<body>
+<div id="wrap"><canvas id="game" width="1280" height="800" aria-label="Lantern Ledger maze game. Use WASD or arrow keys to move, Space for flare, C for chalk, P to pause."></canvas></div>
+<script src="maze-generator.js"></script>
+<script src="fog-and-survey-map.js"></script>
+<script src="lantern-oil-and-scoring.js"></script>
+<script src="tools-flare-chalk-gates.js"></script>
+<script src="canvas-art-and-audio.js"></script>
+<script src="hud-log-and-panels.js"></script>
+<script src="main-game-loop.js"></script>
+</body>
+</html>
